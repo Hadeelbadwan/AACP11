@@ -51,7 +51,7 @@ dependencies = [
     "django-admin-data-views>=0.4.1",
     "django-object-actions>=4.3.0",
     "django-charid-field>=0.4",  # TODO: remove this and dedicated ABID field in favor of using KVTag for charids
-    "django-taggit==6.1.0",     # TODO: remove this in favor of KVTags only
+    "django-taggit==7.0.0",     # TODO: remove this in favor of KVTags only
 
     ### State Management
     "pluggy>=1.5.0",         # for: archivebox plugin system (abx)
